@@ -1,0 +1,1 @@
+Deploy using Netlify CLI from extracted project root: npx netlify-cli login; npx netlify-cli link; npx netlify-cli deploy --prod --build. Select existing site. Configure SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in Netlify production. Name and semester search is not authentication. No PDFs included. Test known student after deployment.
